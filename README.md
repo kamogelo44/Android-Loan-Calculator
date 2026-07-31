@@ -14,13 +14,16 @@ Developed and submitted as part of the Mobile Application Development and Big Da
 - Comprehensive error validation (handles empty fields gracefully).
 
 ## Screenshots
-<img width="821" height="821" alt="image" src="https://github.com/user-attachments/assets/9909d2ea-50e9-47dc-91c6-512338c1299a" />
+<img width="583" height="583" alt="image" src="https://github.com/user-attachments/assets/9909d2ea-50e9-47dc-91c6-512338c1299a" />
+
 *Figure 1: Simple Interest calculation.*
 
 <img width="583" height="583" alt="image" src="https://github.com/user-attachments/assets/e4ae841a-b724-43bd-b05a-1942ca5630aa" />
+
 *Figure 2: Monthly Loan Repayment calculation.*
 
-<img width="503" height="503" alt="image" src="https://github.com/user-attachments/assets/e4625f9e-8145-4858-bcc7-f4884f628b54" />
+<img width="583" height="583" alt="image" src="https://github.com/user-attachments/assets/e4625f9e-8145-4858-bcc7-f4884f628b54" />
+
 *Figure 3: Toast message when fields are left empty.*
 
 ## How to Run
